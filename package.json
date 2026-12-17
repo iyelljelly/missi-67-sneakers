@@ -1,0 +1,14 @@
+{
+  "name": "missi-67-sneakers",
+  "version": "1.0.0",
+  "description": "MISSI — Website E-Commerce & Manajemen Operasional 67 Sneakers Solo (27 Entitas/Kelas, 20 Use Case, 4 Role, AI MISSI For You & Trend Radar)",
+  "type": "module",
+  "scripts": {
+    "seed": "node src/seed.mjs",
+    "start": "node src/server.mjs",
+    "dev": "node --watch src/server.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
